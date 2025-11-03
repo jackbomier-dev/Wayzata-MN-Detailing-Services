@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wayzata Detailing Services | Mobile Car Cleaning in Wayzata, MN</title>
+  <meta name="description" content="Mobile car detailing based in Wayzata, Minnesota. Exterior washes, interior deep cleans, and full details. We come to you.">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand:#ef4444; --brand-dark:#b91c1c; --ink:#0b0b0b; --muted:#6b7280; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color: var(--ink); }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.75); }
+    .shadow-smooth { box-shadow: 0 10px 25px rgba(2,32,71,.08); }
+    .badge { background: rgba(239,68,68,.12); color:#7f1d1d; padding:.25rem .5rem; border-radius: 999px; font-weight:700; font-size:.875rem; letter-spacing:.02em }
+    .gradient { background: radial-gradient(1200px 600px at 10% -10%, rgba(239,68,68,.15), transparent), radial-gradient(1200px 800px at 110% 10%, rgba(0,0,0,.06), transparent), linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+    .hero { background: linear-gradient(180deg, #fff5f5 0%, #ffffff 40%); }
+    .stripe { background-image: repeating-linear-gradient(45deg, rgba(0,0,0,0.04) 0 10px, transparent 10px 20px); }
+  </style>
+  <!-- LocalBusiness JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutomotiveBusiness",
+    "name": "Wayzata Detailing Services",
+    "image": "",
+    "description": "Mobile car cleaning and detailing in Wayzata, Minnesota.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Wayzata",
+      "addressRegion": "MN",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Wayzata","Minnetonka","Plymouth","Orono","Long Lake","Deephaven"],
+    "telephone": "+1-612-666-7101",
+    "email": "jackbomier1@icloud.com",
+    "url": "https://your-domain.com",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body class="gradient">
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-red-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l1.5 6.75A2.25 2.25 0 006 21h12a2.25 2.25 0 002.25-2.25L21.75 12M2.25 12l3-6A2.25 2.25 0 017.35 4.5h9.3A2.25 2.25 0 0120.75 6l3 6M2.25 12h19.5"/></svg>
+        <span class="font-extrabold tracking-tight text-xl">Wayzata <span class="text-red-600">Detailing</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-800">
+        <a href="#services" class="hover:text-red-600">Services</a>
+        <a href="#pricing" class="hover:text-red-600">Pricing</a>
+        <a href="#gallery" class="hover:text-red-600">Gallery</a>
+        <a href="#faq" class="hover:text-red-600">FAQ</a>
+        <a href="#contact" class="hover:text-red-600">Contact</a>
+        <a href="#book" class="ml-2 px-4 py-2 rounded-xl bg-red-600 text-white hover:bg-red-700 shadow-smooth">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="badge">Mobile Detailing • Wayzata, MN</span>
+        <h1 class="mt-4 text-4xl md:text-6xl font-black leading-tight">Sporty clean. <span class="text-red-600">Track‑day shine.</span></h1>
+        <p class="mt-5 text-lg text-gray-700">Owner‑operated by Jack Bomier. On‑site exterior washes, interior deep cleans, and full details for cars, trucks, and SUVs around Lake Minnetonka.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="#book" class="px-6 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth">Get a Quote</a>
+          <a href="#services" class="px-6 py-3 rounded-xl bg-black text-white font-semibold hover:opacity-90">See Services</a>
+        </div>
+        <div class="mt-6 flex items-center gap-6 text-sm text-gray-700">
+          <div class="flex items-center gap-2"><span class="font-semibold">Mobile</span> • We bring water & power</div>
+          <div class="hidden md:block">•</div>
+          <div class="flex items-center gap-2"><span class="font-semibold">Pro‑grade</span> products</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 rounded-3xl stripe"></div>
+        <img alt="Detailing a coupe with sporty finish" class="relative rounded-3xl shadow-smooth" src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <section class="py-10">
+    <div class="max-w-6xl mx-auto px-4 grid sm:grid-cols-3 gap-6">
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">150+</p>
+        <p class="text-gray-700">local vehicles cleaned since 2023</p>
+      </div>
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">5★</p>
+        <p class="text-gray-700">customer‑first service</p>
+      </div>
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">100%</p>
+        <p class="text-gray-700">satisfaction guarantee</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Services</h2>
+      <p class="mt-3 text-gray-700 max-w-2xl">Transparent, no‑drama packages. Every job includes a quick walk‑through before and after so you know exactly what you're getting.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <h3 class="text-xl font-bold">Exterior Refresh</h3>
+          <p class="mt-2 text-gray-700">Snow‑safe foam wash, hand dry, tire & wheel clean, spray wax.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Bug & salt removal</li>
+            <li>Windows & mirrors</li>
+            <li>Plastic trim rejuvenation</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-red-200 bg-white p-6 ring-2 ring-red-100 shadow-smooth">
+          <h3 class="text-xl font-bold">Interior Deep Clean</h3>
+          <p class="mt-2 text-gray-700">Full vacuum, cracks & crevices, mats, wipe‑down, steam & sanitize, UV protectant.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Stain spot‑treat</li>
+            <li>Leather clean & condition</li>
+            <li>Ozone odor treatment (add‑on)</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <h3 class="text-xl font-bold">Full Detail</h3>
+          <p class="mt-2 text-gray-700">Inside + outside refresh with decontamination and shine protection.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Clay bar & paint prep</li>
+            <li>Sealant or spray ceramic</li>
+            <li>Door jambs & trunk</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Simple pricing</h2>
+      <p class="mt-3 text-gray-700 max-w-2xl">Final price depends on size and condition. Get an exact quote in under a minute below.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">Sedans</p>
+          <p class="mt-2 text-3xl font-extrabold">$79–$189</p>
+          <p class="text-sm text-gray-700">Refresh • Interior • Full</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">SUVs & Trucks</p>
+          <p class="mt-2 text-3xl font-extrabold">$99–$239</p>
+          <p class="text-sm text-gray-700">Refresh • Interior • Full</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">Add‑ons</p>
+          <p class="mt-2 text-3xl font-extrabold">$20–$80</p>
+          <p class="text-sm text-gray-700">Pet hair • Salt • Ozone • Engine bay</p>
+        </div>
+      </div>
+      <p class="mt-6 text-xs text-gray-500">*Ask about student and multi‑car discounts.</p>
+    </div>
+  </section>
+
+  <!-- Service Area / CTA -->
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-black">Wayzata & Lake Minnetonka area</h2>
+        <p class="mt-3 text-gray-700">We’re mobile—driveway or garage. Service to Wayzata, Minnetonka, Orono, Long Lake, Plymouth, Deephaven, Tonka Bay, and nearby.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-2 text-gray-800 text-sm">
+          <li class="flex items-center gap-2">✅ Same‑day when available</li>
+          <li class="flex items-center gap-2">✅ Weather‑aware scheduling</li>
+          <li class="flex items-center gap-2">✅ Card, cash, or Venmo</li>
+          <li class="flex items-center gap-2">✅ Insured</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl p-6 bg-white border border-gray-200 shadow-smooth" id="book">
+        <h3 class="text-xl font-bold">Get a fast quote</h3>
+        <p class="mt-1 text-gray-700 text-sm">No spam. We’ll text or email you back with a price and earliest availability.</p>
+        <form class="mt-4 grid gap-3" id="quoteForm">
+          <div>
+            <label class="text-sm font-medium">Name</label>
+            <input required type="text" name="name" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-sm font-medium">Phone</label>
+              <input type="tel" name="phone" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+            </div>
+            <div>
+              <label class="text-sm font-medium">Email</label>
+              <input type="email" name="email" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+            </div>
+          </div>
+          <div>
+            <label class="text-sm font-medium">Vehicle</label>
+            <input required type="text" name="vehicle" placeholder="e.g., 2021 Toyota Camry" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+          </div>
+          <div>
+            <label class="text-sm font-medium">Service</label>
+            <select name="service" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400">
+              <option>Exterior Refresh</option>
+              <option>Interior Deep Clean</option>
+              <option>Full Detail</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm font-medium">Notes</label>
+            <textarea name="notes" rows="3" placeholder="Pet hair, spill, salt stains, preferred days…" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400"></textarea>
+          </div>
+          <button class="mt-2 px-5 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth" type="submit">Request Quote</button>
+          <p id="thanks" class="hidden text-sm text-green-700">Thanks! We’ll get back to you shortly.</p>
+          <p class="text-xs text-gray-600">Or reach out directly: <a class="text-red-700 underline" href="tel:+16126667101">(612) 666‑7101</a> • <a class="text-red-700 underline" href="mailto:jackbomier1@icloud.com?subject=Quote%20Request">jackbomier1@icloud.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Recent results</h2>
+      <p class="mt-3 text-gray-700">Swipe through a few before & afters from local clients.</p>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+        <img class="rounded-2xl shadow-smooth" alt="Foam wash" src="https://images.unsplash.com/photo-1625714886585-0825aaaba3df?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Clean interior" src="https://images.unsplash.com/photo-1512960775069-1a8ee1b3be84?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Wheel detail" src="https://images.unsplash.com/photo-1607816420644-9cf2925cf1d6?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Before and after" src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?q=80&w=1000&auto=format&fit=crop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">Do you need access to water or power?</p>
+          <p class="mt-2 text-gray-700">No worries—we’re set up for mobile jobs. If access is convenient, we’re happy to use yours.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">What if the weather is bad?</p>
+          <p class="mt-2 text-gray-700">We’ll watch the forecast and adjust. Garages work great. If not, we’ll reschedule fast.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">How do I pay?</p>
+          <p class="mt-2 text-gray-700">Card, cash, or Venmo after your walk‑around inspection.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">Are you insured?</p>
+          <p class="mt-2 text-gray-700">Yes. Documentation available on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-black">Questions? Text or call.</h2>
+        <p class="mt-3 text-gray-700">Hours: Mon–Sat 8am–6pm • Closed Sunday</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a class="px-5 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth" href="tel:+16126667101">(612) 666‑7101</a>
+          <a class="px-5 py-3 rounded-xl bg-black text-white font-semibold hover:opacity-90" href="mailto:jackbomier1@icloud.com?subject=Detail%20Inquiry">jackbomier1@icloud.com</a>
+        </div>
+        <p class="mt-4 text-sm text-gray-700">Follow along: <a class="underline text-red-700" href="#">@wayzatadetailing</a></p>
+      </div>
+      <div class="rounded-3xl border border-gray-200 p-6 bg-white shadow-smooth">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-700 font-bold">WD</div>
+          <div>
+            <p class="font-semibold">Owner‑Operated</p>
+            <p class="text-sm text-gray-700">Proudly serving since 2023</p>
+          </div>
+        </div>
+        <blockquote class="mt-4 text-gray-800 italic">“Super responsive and the car looked brand new. Will definitely book again before winter.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-700">
+      <p>© <span id="y"></span> Wayzata Detailing Services. All rights reserved.</p>
+      <p>Wayzata, Minnesota • Mobile service</p>
+    </div>
+  </footer>
+
+  <script>
+    // simple mailto fallback for quotes
+    const form = document.getElementById('quoteForm');
+    const thanks = document.getElementById('thanks');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const subject = `Quote request – ${data.get('name')} (${data.get('vehicle')})`;
+      const body = `Name: ${data.get('name')}` + `
+Phone: ${data.get('phone')}` + `
+Email: ${data.get('email')}` + `
+Vehicle: ${data.get('vehicle')}` + `
+Service: ${data.get('service')}` + `
+Notes: ${data.get('notes')}`;
+      window.location.href = `mailto:jackbomier1@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      thanks.classList.remove('hidden');
+      form.reset();
+    });
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wayzata Detailing Services | Mobile Car Cleaning in Wayzata, MN</title>
+  <meta name="description" content="Mobile car detailing based in Wayzata, Minnesota. Exterior washes, interior deep cleans, and full details. We come to you.">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --brand:#ef4444; --brand-dark:#b91c1c; --ink:#0b0b0b; --muted:#6b7280; }
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color: var(--ink); }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.75); }
+    .shadow-smooth { box-shadow: 0 10px 25px rgba(2,32,71,.08); }
+    .badge { background: rgba(239,68,68,.12); color:#7f1d1d; padding:.25rem .5rem; border-radius: 999px; font-weight:700; font-size:.875rem; letter-spacing:.02em }
+    .gradient { background: radial-gradient(1200px 600px at 10% -10%, rgba(239,68,68,.15), transparent), radial-gradient(1200px 800px at 110% 10%, rgba(0,0,0,.06), transparent), linear-gradient(180deg, #ffffff 0%, #f8fafc 100%); }
+    .hero { background: linear-gradient(180deg, #fff5f5 0%, #ffffff 40%); }
+    .stripe { background-image: repeating-linear-gradient(45deg, rgba(0,0,0,0.04) 0 10px, transparent 10px 20px); }
+  </style>
+  <!-- LocalBusiness JSON-LD for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutomotiveBusiness",
+    "name": "Wayzata Detailing Services",
+    "image": "",
+    "description": "Mobile car cleaning and detailing in Wayzata, Minnesota.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Wayzata",
+      "addressRegion": "MN",
+      "addressCountry": "US"
+    },
+    "areaServed": ["Wayzata","Minnetonka","Plymouth","Orono","Long Lake","Deephaven"],
+    "telephone": "+1-612-666-7101",
+    "email": "jackbomier1@icloud.com",
+    "url": "https://your-domain.com",
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body class="gradient">
+  <!-- Nav -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-red-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l1.5 6.75A2.25 2.25 0 006 21h12a2.25 2.25 0 002.25-2.25L21.75 12M2.25 12l3-6A2.25 2.25 0 017.35 4.5h9.3A2.25 2.25 0 0120.75 6l3 6M2.25 12h19.5"/></svg>
+        <span class="font-extrabold tracking-tight text-xl">Wayzata <span class="text-red-600">Detailing</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-800">
+        <a href="#services" class="hover:text-red-600">Services</a>
+        <a href="#pricing" class="hover:text-red-600">Pricing</a>
+        <a href="#gallery" class="hover:text-red-600">Gallery</a>
+        <a href="#faq" class="hover:text-red-600">FAQ</a>
+        <a href="#contact" class="hover:text-red-600">Contact</a>
+        <a href="#book" class="ml-2 px-4 py-2 rounded-xl bg-red-600 text-white hover:bg-red-700 shadow-smooth">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="max-w-6xl mx-auto px-4 py-20 md:py-28 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="badge">Mobile Detailing • Wayzata, MN</span>
+        <h1 class="mt-4 text-4xl md:text-6xl font-black leading-tight">Sporty clean. <span class="text-red-600">Track‑day shine.</span></h1>
+        <p class="mt-5 text-lg text-gray-700">Owner‑operated by Jack Bomier. On‑site exterior washes, interior deep cleans, and full details for cars, trucks, and SUVs around Lake Minnetonka.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="#book" class="px-6 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth">Get a Quote</a>
+          <a href="#services" class="px-6 py-3 rounded-xl bg-black text-white font-semibold hover:opacity-90">See Services</a>
+        </div>
+        <div class="mt-6 flex items-center gap-6 text-sm text-gray-700">
+          <div class="flex items-center gap-2"><span class="font-semibold">Mobile</span> • We bring water & power</div>
+          <div class="hidden md:block">•</div>
+          <div class="flex items-center gap-2"><span class="font-semibold">Pro‑grade</span> products</div>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="absolute -inset-4 rounded-3xl stripe"></div>
+        <img alt="Detailing a coupe with sporty finish" class="relative rounded-3xl shadow-smooth" src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=1600&auto=format&fit=crop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust bar -->
+  <section class="py-10">
+    <div class="max-w-6xl mx-auto px-4 grid sm:grid-cols-3 gap-6">
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">150+</p>
+        <p class="text-gray-700">local vehicles cleaned since 2023</p>
+      </div>
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">5★</p>
+        <p class="text-gray-700">customer‑first service</p>
+      </div>
+      <div class="glass rounded-2xl p-6 shadow-smooth border border-red-100">
+        <p class="text-3xl font-extrabold text-red-700">100%</p>
+        <p class="text-gray-700">satisfaction guarantee</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Services</h2>
+      <p class="mt-3 text-gray-700 max-w-2xl">Transparent, no‑drama packages. Every job includes a quick walk‑through before and after so you know exactly what you're getting.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <h3 class="text-xl font-bold">Exterior Refresh</h3>
+          <p class="mt-2 text-gray-700">Snow‑safe foam wash, hand dry, tire & wheel clean, spray wax.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Bug & salt removal</li>
+            <li>Windows & mirrors</li>
+            <li>Plastic trim rejuvenation</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-red-200 bg-white p-6 ring-2 ring-red-100 shadow-smooth">
+          <h3 class="text-xl font-bold">Interior Deep Clean</h3>
+          <p class="mt-2 text-gray-700">Full vacuum, cracks & crevices, mats, wipe‑down, steam & sanitize, UV protectant.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Stain spot‑treat</li>
+            <li>Leather clean & condition</li>
+            <li>Ozone odor treatment (add‑on)</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <h3 class="text-xl font-bold">Full Detail</h3>
+          <p class="mt-2 text-gray-700">Inside + outside refresh with decontamination and shine protection.</p>
+          <ul class="mt-4 space-y-2 text-sm text-gray-700 list-disc list-inside">
+            <li>Clay bar & paint prep</li>
+            <li>Sealant or spray ceramic</li>
+            <li>Door jambs & trunk</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Simple pricing</h2>
+      <p class="mt-3 text-gray-700 max-w-2xl">Final price depends on size and condition. Get an exact quote in under a minute below.</p>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">Sedans</p>
+          <p class="mt-2 text-3xl font-extrabold">$79–$189</p>
+          <p class="text-sm text-gray-700">Refresh • Interior • Full</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">SUVs & Trucks</p>
+          <p class="mt-2 text-3xl font-extrabold">$99–$239</p>
+          <p class="text-sm text-gray-700">Refresh • Interior • Full</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 p-6 shadow-smooth">
+          <p class="text-sm font-semibold text-red-700">Add‑ons</p>
+          <p class="mt-2 text-3xl font-extrabold">$20–$80</p>
+          <p class="text-sm text-gray-700">Pet hair • Salt • Ozone • Engine bay</p>
+        </div>
+      </div>
+      <p class="mt-6 text-xs text-gray-500">*Ask about student and multi‑car discounts.</p>
+    </div>
+  </section>
+
+  <!-- Service Area / CTA -->
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-black">Wayzata & Lake Minnetonka area</h2>
+        <p class="mt-3 text-gray-700">We’re mobile—driveway or garage. Service to Wayzata, Minnetonka, Orono, Long Lake, Plymouth, Deephaven, Tonka Bay, and nearby.</p>
+        <ul class="mt-4 grid grid-cols-2 gap-2 text-gray-800 text-sm">
+          <li class="flex items-center gap-2">✅ Same‑day when available</li>
+          <li class="flex items-center gap-2">✅ Weather‑aware scheduling</li>
+          <li class="flex items-center gap-2">✅ Card, cash, or Venmo</li>
+          <li class="flex items-center gap-2">✅ Insured</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl p-6 bg-white border border-gray-200 shadow-smooth" id="book">
+        <h3 class="text-xl font-bold">Get a fast quote</h3>
+        <p class="mt-1 text-gray-700 text-sm">No spam. We’ll text or email you back with a price and earliest availability.</p>
+        <form class="mt-4 grid gap-3" id="quoteForm">
+          <div>
+            <label class="text-sm font-medium">Name</label>
+            <input required type="text" name="name" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="text-sm font-medium">Phone</label>
+              <input type="tel" name="phone" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+            </div>
+            <div>
+              <label class="text-sm font-medium">Email</label>
+              <input type="email" name="email" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+            </div>
+          </div>
+          <div>
+            <label class="text-sm font-medium">Vehicle</label>
+            <input required type="text" name="vehicle" placeholder="e.g., 2021 Toyota Camry" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400" />
+          </div>
+          <div>
+            <label class="text-sm font-medium">Service</label>
+            <select name="service" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400">
+              <option>Exterior Refresh</option>
+              <option>Interior Deep Clean</option>
+              <option>Full Detail</option>
+            </select>
+          </div>
+          <div>
+            <label class="text-sm font-medium">Notes</label>
+            <textarea name="notes" rows="3" placeholder="Pet hair, spill, salt stains, preferred days…" class="mt-1 w-full rounded-xl border border-gray-300 p-3 focus:ring-2 focus:ring-red-200 focus:border-red-400"></textarea>
+          </div>
+          <button class="mt-2 px-5 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth" type="submit">Request Quote</button>
+          <p id="thanks" class="hidden text-sm text-green-700">Thanks! We’ll get back to you shortly.</p>
+          <p class="text-xs text-gray-600">Or reach out directly: <a class="text-red-700 underline" href="tel:+16126667101">(612) 666‑7101</a> • <a class="text-red-700 underline" href="mailto:jackbomier1@icloud.com?subject=Quote%20Request">jackbomier1@icloud.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">Recent results</h2>
+      <p class="mt-3 text-gray-700">Swipe through a few before & afters from local clients.</p>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3">
+        <img class="rounded-2xl shadow-smooth" alt="Foam wash" src="https://images.unsplash.com/photo-1625714886585-0825aaaba3df?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Clean interior" src="https://images.unsplash.com/photo-1512960775069-1a8ee1b3be84?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Wheel detail" src="https://images.unsplash.com/photo-1607816420644-9cf2925cf1d6?q=80&w=1000&auto=format&fit=crop" />
+        <img class="rounded-2xl shadow-smooth" alt="Before and after" src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?q=80&w=1000&auto=format&fit=crop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">Do you need access to water or power?</p>
+          <p class="mt-2 text-gray-700">No worries—we’re set up for mobile jobs. If access is convenient, we’re happy to use yours.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">What if the weather is bad?</p>
+          <p class="mt-2 text-gray-700">We’ll watch the forecast and adjust. Garages work great. If not, we’ll reschedule fast.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">How do I pay?</p>
+          <p class="mt-2 text-gray-700">Card, cash, or Venmo after your walk‑around inspection.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-smooth">
+          <p class="font-semibold">Are you insured?</p>
+          <p class="mt-2 text-gray-700">Yes. Documentation available on request.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-black">Questions? Text or call.</h2>
+        <p class="mt-3 text-gray-700">Hours: Mon–Sat 8am–6pm • Closed Sunday</p>
+        <div class="mt-5 flex flex-col sm:flex-row gap-3">
+          <a class="px-5 py-3 rounded-xl bg-red-600 text-white font-semibold hover:bg-red-700 shadow-smooth" href="tel:+16126667101">(612) 666‑7101</a>
+          <a class="px-5 py-3 rounded-xl bg-black text-white font-semibold hover:opacity-90" href="mailto:jackbomier1@icloud.com?subject=Detail%20Inquiry">jackbomier1@icloud.com</a>
+        </div>
+        <p class="mt-4 text-sm text-gray-700">Follow along: <a class="underline text-red-700" href="#">@wayzatadetailing</a></p>
+      </div>
+      <div class="rounded-3xl border border-gray-200 p-6 bg-white shadow-smooth">
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-full bg-red-100 flex items-center justify-center text-red-700 font-bold">WD</div>
+          <div>
+            <p class="font-semibold">Owner‑Operated</p>
+            <p class="text-sm text-gray-700">Proudly serving since 2023</p>
+          </div>
+        </div>
+        <blockquote class="mt-4 text-gray-800 italic">“Super responsive and the car looked brand new. Will definitely book again before winter.”</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-700">
+      <p>© <span id="y"></span> Wayzata Detailing Services. All rights reserved.</p>
+      <p>Wayzata, Minnesota • Mobile service</p>
+    </div>
+  </footer>
+
+  <script>
+    // simple mailto fallback for quotes
+    const form = document.getElementById('quoteForm');
+    const thanks = document.getElementById('thanks');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const subject = `Quote request – ${data.get('name')} (${data.get('vehicle')})`;
+      const body = `Name: ${data.get('name')}` + `
+Phone: ${data.get('phone')}` + `
+Email: ${data.get('email')}` + `
+Vehicle: ${data.get('vehicle')}` + `
+Service: ${data.get('service')}` + `
+Notes: ${data.get('notes')}`;
+      window.location.href = `mailto:jackbomier1@icloud.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      thanks.classList.remove('hidden');
+      form.reset();
+    });
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
